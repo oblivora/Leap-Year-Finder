@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Leap Year Finder & Calculator | Check Any Year</title>
     
     <meta name="description" content="Quickly check if any year is a leap year with our free online Leap Year Finder. Simple, fast, and accurate leap year calculator." />
@@ -11,29 +11,29 @@
     <meta property="og:description" content="Check if a year is a leap year instantly." />
     
     
-	<style>
-		body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;margin:0;padding:0;display:flex;min-height:100vh;align-items:center;justify-content:center;background:#f4f7fb}
-		.card{background:#fff;padding:28px;border-radius:10px;box-shadow:0 6px 18px rgba(35,43,60,0.08);width:320px}
-		h1{font-size:18px;margin:0 0 12px}
-		label{font-size:13px;color:#333}
-		input[type=number]{width:100%;padding:10px;margin:8px 0 12px;border:1px solid #d6dbea;border-radius:6px;font-size:15px}
-		button{width:100%;padding:10px;border:0;background:#2563eb;color:#fff;border-radius:6px;font-weight:600;cursor:pointer}
-		.result{margin-top:12px;padding:10px;border-radius:6px;background:#f1f5f9;color:#0f172a;text-align:center}
-		.hint{font-size:12px;color:#64748b;margin-top:8px;text-align:center}
-		.author-link{color:#2563eb;text-decoration:none;transition:transform .2s ease,color .2s ease;display:inline-block}
-		.author-link:hover{color:#1d4ed8;transform:translateY(-2px)}
-		.author-link:focus{outline:none;box-shadow:0 0 0 3px rgba(37,99,235,.25)}
-	</style>
+    <style>
+        body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;margin:0;padding:0;display:flex;min-height:100vh;align-items:center;justify-content:center;background:#f4f7fb}
+        .card{background:#fff;padding:28px;border-radius:10px;box-shadow:0 6px 18px rgba(35,43,60,0.08);width:320px}
+        h1{font-size:18px;margin:0 0 12px}
+        label{font-size:13px;color:#333}
+        input[type=number]{width:100%;padding:10px;margin:8px 0 12px;border:1px solid #d6dbea;border-radius:6px;font-size:15px}
+        button{width:100%;padding:10px;border:0;background:#2563eb;color:#fff;border-radius:6px;font-weight:600;cursor:pointer}
+        .result{margin-top:12px;padding:10px;border-radius:6px;background:#f1f5f9;color:#0f172a;text-align:center}
+        .hint{font-size:12px;color:#64748b;margin-top:8px;text-align:center}
+        .author-link{color:#2563eb;text-decoration:none;transition:transform .2s ease,color .2s ease;display:inline-block}
+        .author-link:hover{color:#1d4ed8;transform:translateY(-2px)}
+        .author-link:focus{outline:none;box-shadow:0 0 0 3px rgba(37,99,235,.25)}
+    </style>
 </head>
 <body>
-	<main class="card" role="main">
-		<h1>Leap Year Finder</h1>
+    <main class="card" role="main">
+        <h1>Leap Year Finder</h1>
         
         <form id="leapForm" method="POST">
-			<label for="year">Enter a year</label>
+            <label for="year">Enter a year</label>
             <input id="year" name="year" type="number" inputmode="numeric" placeholder="e.g. 2024" required />
-			<button id="check" type="submit">Check</button>
-		</form>
+            <button id="check" type="submit">Check</button>
+        </form>
 
         {% if result is not none %}
         <div class="result">

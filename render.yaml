@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: leap-year-finder
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    pythonVersion: "3.14.3"
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
